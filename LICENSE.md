@@ -1,4 +1,4 @@
-# 
+# secure MathType for PC | MathType for Windows Script | matrix-operations + LaTeX-support is the best MathType for PC | MathType for Windows script, featuring matrix-operations and
 
 
 
